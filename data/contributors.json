@@ -786,6 +786,15 @@
         "Added agentguard, ctxpack, judgekit, mcp-guard, ragbench, and tokencost to AI Coding & Development category"
       ],
       "role": "Contributor"
+    },
+    {
+      "name": "alichherawalla",
+      "github": "alichherawalla",
+      "avatar": "https://github.com/alichherawalla.png",
+      "tagline": "Off Grid AI",
+      "contributions": ["Added Off Grid AI Desktop to AI Local Models"],
+      "website": "https://getoffgridai.co",
+      "role": "Contributor"
     }
   ]
 }

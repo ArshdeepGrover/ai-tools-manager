@@ -1137,6 +1137,11 @@
           "title": "DeepSeek",
           "url": "https://github.com/deepseek-ai",
           "description": "Open-source DeepSeek models for local/edge AI"
+        },
+        {
+          "title": "Off Grid AI Desktop",
+          "url": "https://github.com/off-grid-ai/OGAD",
+          "description": "Private local AI chat, images and file search app"
         }
       ]
     }
