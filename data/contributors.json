@@ -786,6 +786,16 @@
         "Added agentguard, ctxpack, judgekit, mcp-guard, ragbench, and tokencost to AI Coding & Development category"
       ],
       "role": "Contributor"
+    },
+    {
+      "name": "John Xie",
+      "github": "johnxie",
+      "avatar": "https://github.com/johnxie.png",
+      "contributions": [
+        "Recategorized Taskade into AI Coding & Development with Taskade Genesis and Taskade EVE capability copy"
+      ],
+      "role": "Contributor",
+      "website": "https://www.taskade.com"
     }
   ]
 }
