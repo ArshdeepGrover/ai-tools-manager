@@ -636,6 +636,11 @@
           "title": "Datacircle",
           "url": "https://datacircle.dev",
           "description": "Find the best GTM APIs. A free, open API with no key lists every API and who is best for each, at api.datacircle.dev/v1."
+        },
+        {
+          "title": "Free LLM API Hub",
+          "url": "https://freellmapihub.com",
+          "description": "Open dataset (MIT) of free LLM API tiers, dated and sourced"
         }
       ]
     },
