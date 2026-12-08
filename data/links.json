@@ -807,6 +807,11 @@
           "title": "GetYouTubeTranscript",
           "url": "https://getyoutubetranscript.com",
           "description": "YouTube transcripts, subtitles and AI video summaries"
+        },
+        {
+          "title": "Kleo AI",
+          "url": "https://kleooai.com",
+          "description": "Chat-based studio for AI video, images, voice and music"
         }
       ]
     },
