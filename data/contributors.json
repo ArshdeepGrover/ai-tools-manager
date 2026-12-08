@@ -786,6 +786,16 @@
         "Added agentguard, ctxpack, judgekit, mcp-guard, ragbench, and tokencost to AI Coding & Development category"
       ],
       "role": "Contributor"
+    },
+    {
+      "name": "Konrad Sierzputowski",
+      "github": "conrader",
+      "avatar": "https://github.com/conrader.png",
+      "contributions": [
+        "Added Plainsay to AI Video & Audio category"
+      ],
+      "website": "https://plainsay.app",
+      "role": "Contributor"
     }
   ]
 }
