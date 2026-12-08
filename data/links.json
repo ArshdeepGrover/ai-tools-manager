@@ -807,6 +807,11 @@
           "title": "GetYouTubeTranscript",
           "url": "https://getyoutubetranscript.com",
           "description": "YouTube transcripts, subtitles and AI video summaries"
+        },
+        {
+          "title": "Plainsay",
+          "url": "https://plainsay.app",
+          "description": "MIT-licensed native macOS menu bar dictation app using on-device WhisperKit and NVIDIA Parakeet TDT v3, with optional BYOK, local Ollama, or Cloud text polishing"
         }
       ]
     },
