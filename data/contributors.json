@@ -786,6 +786,16 @@
         "Added agentguard, ctxpack, judgekit, mcp-guard, ragbench, and tokencost to AI Coding & Development category"
       ],
       "role": "Contributor"
+    },
+    {
+      "name": "Kleo AI",
+      "github": "tonnooooo",
+      "avatar": "https://github.com/tonnooooo.png",
+      "contributions": [
+        "Added Kleo AI to AI Video & Audio"
+      ],
+      "role": "Contributor",
+      "website": "https://kleooai.com"
     }
   ]
 }
