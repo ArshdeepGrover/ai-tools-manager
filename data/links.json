@@ -820,6 +820,11 @@
           "description": "Free AI meeting transcription"
         },
         {
+          "title": "Echo99",
+          "url": "https://www.echo99.app/",
+          "description": "Local Mac call recording and speaker-labeled transcripts"
+        },
+        {
           "title": "Transcribe Video: To The Text",
           "url": "https://video2text.ttt.so",
           "description": "iOS app for video/YouTube/Vimeo/live-voice transcription with speaker split, Summarize, and TXT/DOCX export; free \u22485 min + 5 MB"
