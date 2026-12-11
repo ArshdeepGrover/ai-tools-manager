@@ -5,6 +5,15 @@ on:
     paths:
       - "data/links.json"
       - "data/contributors.json"
+  # Also validate the merge result. PR runs only check the branch head, so
+  # damage introduced while resolving a conflict reaches master unchecked.
+  push:
+    branches:
+      - master
+      - production
+    paths:
+      - "data/links.json"
+      - "data/contributors.json"
 
 jobs:
   validate-data:
@@ -13,6 +22,10 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          # Full history so the validator can compare against the base branch
+          # and apply the description-length rule only to new or edited tools.
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -26,7 +39,11 @@ jobs:
           # Check if links.json exists and validate
           if [ -f "data/links.json" ]; then
             echo "📝 Validating links.json..."
-            node scripts/validate-links.js --duplicates-only
+            if [ -n "${{ github.base_ref }}" ]; then
+              node scripts/validate-links.js --duplicates-only --base "origin/${{ github.base_ref }}"
+            else
+              node scripts/validate-links.js --duplicates-only
+            fi
           fi
 
           # Check if contributors.json exists and validate  
@@ -37,18 +54,26 @@ jobs:
 
           echo "✅ All validations completed successfully!"
 
-
-
       - name: Comment on PR if validation fails
-        if: failure()
+        # Only on pull_request: context.issue.number and
+        # context.payload.pull_request do not exist on a push event.
+        if: failure() && github.event_name == 'pull_request'
         uses: actions/github-script@v7
         with:
           script: |
-            const changedFiles = context.payload.pull_request.changed_files || [];
+            // pull_request.changed_files is a COUNT, not a list - calling
+            // .includes() on it throws. Fetch the actual filenames instead.
+            const { data: files } = await github.rest.pulls.listFiles({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.issue.number,
+              per_page: 100
+            });
+            const changedFiles = files.map((f) => f.filename);
             let message = '❌ **Data Validation Failed**\n\n';
 
             if (changedFiles.includes('data/links.json')) {
-              message += '• **Links**: Duplicate titles or URLs detected\n';
+              message += '• **Links**: duplicate, merged or invalid tool entries (missing field, non-HTTPS URL, or a new/edited description over 60 characters)\n';
             }
 
             if (changedFiles.includes('data/contributors.json')) {
@@ -58,10 +83,10 @@ jobs:
             message += '\nCheck the workflow logs for detailed error messages.\n';
             message += 'Please fix these issues and push your changes again.\n\n';
             message += '**Local Testing:**\n';
-            message += '• Links: `node scripts/validate-links.js --duplicates-only`\n';
+            message += '• Links: `node scripts/validate-links.js --duplicates-only --base origin/master`\n';
             message += '• Contributors: `node scripts/validate-contributors.js --quick`';
 
-            github.rest.issues.createComment({
+            await github.rest.issues.createComment({
               issue_number: context.issue.number,
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -69,11 +94,19 @@ jobs:
             })
 
       - name: Comment on PR if validation passes
-        if: success()
+        if: success() && github.event_name == 'pull_request'
         uses: actions/github-script@v7
         with:
           script: |
-            const changedFiles = context.payload.pull_request.changed_files || [];
+            // pull_request.changed_files is a COUNT, not a list - calling
+            // .includes() on it throws. Fetch the actual filenames instead.
+            const { data: files } = await github.rest.pulls.listFiles({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.issue.number,
+              per_page: 100
+            });
+            const changedFiles = files.map((f) => f.filename);
             let message = '✅ **Data Validation Passed**\n\n';
 
             if (changedFiles.includes('data/links.json')) {
@@ -86,7 +119,7 @@ jobs:
 
             message += '\nReady for review and merge! 🚀';
 
-            github.rest.issues.createComment({
+            await github.rest.issues.createComment({
               issue_number: context.issue.number,
               owner: context.repo.owner,
               repo: context.repo.repo,
