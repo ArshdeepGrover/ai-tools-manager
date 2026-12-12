@@ -483,6 +483,11 @@
           "description": "Build apps and websites by chatting with AI"
         },
         {
+          "title": "Taskade",
+          "url": "https://www.taskade.com",
+          "description": "Build hosted apps, AI agents, and automations from a prompt"
+        },
+        {
           "title": "CodeRabbit",
           "url": "https://coderabbit.ai/",
           "description": "AI code reviews and suggestions directly in your editor"
@@ -868,11 +873,6 @@
           "title": "Genspark AI",
           "url": "https://genspark.ai",
           "description": "AI-powered search and research assistant"
-        },
-        {
-          "title": "Taskade",
-          "url": "https://taskade.com/",
-          "description": "AI to-do lists, outlines, and workflows"
         },
         {
           "title": "Tudo",
