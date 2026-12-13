@@ -786,6 +786,17 @@
         "Added agentguard, ctxpack, judgekit, mcp-guard, ragbench, and tokencost to AI Coding & Development category"
       ],
       "role": "Contributor"
+    },
+    {
+      "name": "Tomas Zeman",
+      "github": "ertra",
+      "avatar": "https://github.com/ertra.png",
+      "tagline": "Developer of Echo99",
+      "contributions": [
+        "Added Echo99 to AI Productivity"
+      ],
+      "website": "https://www.echo99.app/",
+      "role": "Contributor"
     }
   ]
 }
