@@ -797,6 +797,17 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "Frederick Abila",
+      "github": "fredabila",
+      "avatar": "https://github.com/fredabila.png",
+      "tagline": "Founder of Vidmoat",
+      "contributions": [
+        "Added Vidmoat to AI Video & Audio"
+      ],
+      "website": "https://www.vidmoat.com",
+      "role": "Contributor"
     }
   ]
 }
