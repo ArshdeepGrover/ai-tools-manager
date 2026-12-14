@@ -797,6 +797,15 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "Ankur Shrestha",
+      "github": "ankurmans",
+      "avatar": "https://github.com/ankurmans.png",
+      "contributions": [
+        "Added Pepys Transcribe to AI Video & Audio"
+      ],
+      "role": "Contributor"
     }
   ]
 }

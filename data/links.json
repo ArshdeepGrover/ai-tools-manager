@@ -807,6 +807,11 @@
           "title": "GetYouTubeTranscript",
           "url": "https://getyoutubetranscript.com",
           "description": "YouTube transcripts, subtitles and AI video summaries"
+        },
+        {
+          "title": "Pepys Transcribe",
+          "url": "https://pepys.co/",
+          "description": "Transcribe audio and video with timestamps and optional speaker labels. First 60 minutes free once, then pay as you go."
         }
       ]
     },
