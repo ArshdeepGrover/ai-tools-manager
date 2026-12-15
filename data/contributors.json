@@ -797,6 +797,17 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "AutoCat",
+      "github": "ij8055563-wq",
+      "avatar": "https://github.com/ij8055563-wq.png",
+      "tagline": "Free tools and token risk data",
+      "contributions": [
+        "Added AutoCat to AI Productivity"
+      ],
+      "website": "https://autocatsol.com",
+      "role": "Contributor"
     }
   ]
 }
