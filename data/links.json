@@ -1013,6 +1013,11 @@
           "title": "SummarizAI",
           "url": "https://summarizai.ink",
           "description": "Chrome extension that adds AI summaries, chapters, chat, and study flashcards to YouTube videos (free plan)"
+        },
+        {
+          "title": "Health Vietnam",
+          "url": "https://github.com/healthvietnam/healthvietnam.com",
+          "description": "Free health calculators, 5 Agent Skills & zero-auth MCP."
         }
       ]
     },

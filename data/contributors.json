@@ -797,6 +797,17 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "Health Vietnam Maintainers",
+      "github": "pluginmd",
+      "avatar": "https://github.com/pluginmd.png",
+      "tagline": "Open Multilingual Health Reference & Clinical AI Tools",
+      "contributions": [
+        "Added Health Vietnam to AI Productivity"
+      ],
+      "website": "https://healthvietnam.com/en",
+      "role": "Contributor"
     }
   ]
 }
