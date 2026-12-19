@@ -807,6 +807,11 @@
           "title": "GetYouTubeTranscript",
           "url": "https://getyoutubetranscript.com",
           "description": "YouTube transcripts, subtitles and AI video summaries"
+        },
+        {
+          "title": "ClipReap",
+          "url": "https://freeaiclipper.com/",
+          "description": "Free browser AI video clipper for 9:16 vertical shorts"
         }
       ]
     },

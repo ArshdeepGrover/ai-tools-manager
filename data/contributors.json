@@ -797,6 +797,15 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "Jason Yu",
+      "github": "xxrenzhe",
+      "avatar": "https://github.com/xxrenzhe.png",
+      "tagline": "Maker of ClipReap",
+      "contributions": ["Added ClipReap to AI Video & Audio"],
+      "website": "https://freeaiclipper.com/",
+      "role": "Contributor"
     }
   ]
 }
