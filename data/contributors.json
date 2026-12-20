@@ -797,6 +797,17 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "liuxiaopai-ai",
+      "github": "liuxiaopai-ai",
+      "avatar": "https://github.com/liuxiaopai-ai.png",
+      "tagline": "Maintainer of A7s Builder (A7s-AI)",
+      "contributions": [
+        "Added A7s Builder to AI Coding & Development"
+      ],
+      "website": "https://builder.a7s.ai",
+      "role": "Contributor"
     }
   ]
 }
