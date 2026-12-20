@@ -797,6 +797,15 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "yochabar",
+      "github": "yochabar",
+      "avatar": "https://github.com/yochabar.png",
+      "contributions": [
+        "Added SealedIn MCP public model discovery"
+      ],
+      "role": "Contributor"
     }
   ]
 }
