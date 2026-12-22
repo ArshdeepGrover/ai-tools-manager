@@ -797,6 +797,17 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "60db Team",
+      "github": "uditgoenka",
+      "avatar": "https://github.com/uditgoenka.png",
+      "tagline": "Team behind 60db",
+      "contributions": [
+        "Added 60db to AI Video & Audio"
+      ],
+      "website": "https://60db.ai",
+      "role": "Contributor"
     }
   ]
 }
