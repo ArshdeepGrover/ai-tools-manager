@@ -807,6 +807,11 @@
           "title": "GetYouTubeTranscript",
           "url": "https://getyoutubetranscript.com",
           "description": "YouTube transcripts, subtitles and AI video summaries"
+        },
+        {
+          "title": "60db",
+          "url": "https://60db.ai",
+          "description": "Text to speech, speech to text and voice cloning"
         }
       ]
     },
