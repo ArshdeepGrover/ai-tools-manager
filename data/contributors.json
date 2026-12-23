@@ -797,6 +797,15 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "Paco Cartones",
+      "github": "pacocartones",
+      "avatar": "https://github.com/pacocartones.png",
+      "contributions": [
+        "Added Free LLM API Hub to AI Coding & Development category"
+      ],
+      "role": "Contributor"
     }
   ]
 }
