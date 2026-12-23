@@ -807,6 +807,11 @@
           "title": "GetYouTubeTranscript",
           "url": "https://getyoutubetranscript.com",
           "description": "YouTube transcripts, subtitles and AI video summaries"
+        },
+        {
+          "title": "VidTidy",
+          "url": "https://vidtidy.cn/",
+          "description": "Online AI video tools: remove subtitles and watermarks, extract transcripts, restore quality. Freemium, 50 free credits on signup"
         }
       ]
     },
