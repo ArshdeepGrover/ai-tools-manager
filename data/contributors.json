@@ -797,6 +797,15 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "Seb AI",
+      "github": "UnknownXExploits",
+      "avatar": "https://github.com/UnknownXExploits.png",
+      "tagline": "Seb AI Inc",
+      "contributions": ["Added Seb AI to AI Writing & Content"],
+      "website": "https://sebaioffical.lovable.app",
+      "role": "Contributor"
     }
   ]
 }
