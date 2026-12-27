@@ -636,6 +636,11 @@
           "title": "Datacircle",
           "url": "https://datacircle.dev",
           "description": "Find the best GTM APIs. A free, open API with no key lists every API and who is best for each, at api.datacircle.dev/v1."
+        },
+        {
+          "title": "MartLLM",
+          "url": "https://martllm.com",
+          "description": "OpenAI-compatible API + MCP for chat, image, video, audio"
         }
       ]
     },

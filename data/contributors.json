@@ -797,6 +797,16 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "AL Global",
+      "github": "al-global-tech",
+      "avatar": "https://github.com/al-global-tech.png",
+      "contributions": [
+        "Added MartLLM to AI Coding & Development"
+      ],
+      "website": "https://martllm.com",
+      "role": "Contributor"
     }
   ]
 }
