@@ -807,6 +807,11 @@
           "title": "GetYouTubeTranscript",
           "url": "https://getyoutubetranscript.com",
           "description": "YouTube transcripts, subtitles and AI video summaries"
+        },
+        {
+          "title": "Music AI Analyzer",
+          "url": "https://musicaianalyzer.com",
+          "description": "Free browser BPM/key detector and AI music prompt analyzer"
         }
       ]
     },

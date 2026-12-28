@@ -797,6 +797,17 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "Hok Choi",
+      "github": "hokchoi",
+      "avatar": "https://github.com/hokchoi.png",
+      "tagline": "Maker of Music AI Analyzer",
+      "contributions": [
+        "Added Music AI Analyzer to AI Video & Audio"
+      ],
+      "website": "https://musicaianalyzer.com",
+      "role": "Contributor"
     }
   ]
 }
