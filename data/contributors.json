@@ -788,6 +788,35 @@
       "role": "Contributor"
     },
     {
+      "name": "Konrad Sierzputowski",
+      "github": "conrader",
+      "avatar": "https://github.com/conrader.png",
+      "contributions": [
+        "Added Plainsay to AI Video & Audio category"
+      ],
+      "website": "https://plainsay.app",
+      "name": "Kleo AI",
+      "github": "tonnooooo",
+      "avatar": "https://github.com/tonnooooo.png",
+      "contributions": [
+        "Added Kleo AI to AI Video & Audio"
+      ],
+      "role": "Contributor",
+      "website": "https://kleooai.com"
+      "name": "alichherawalla",
+      "github": "alichherawalla",
+      "avatar": "https://github.com/alichherawalla.png",
+      "tagline": "Off Grid AI",
+      "contributions": ["Added Off Grid AI Desktop to AI Local Models"],
+      "website": "https://getoffgridai.co",
+      "name": "KevinKaul",
+      "github": "KevinKaul",
+      "avatar": "https://github.com/KevinKaul.png",
+      "contributions": [
+        "Proposed FastScribe for the AI Video & Audio category"
+      ],
+    },
+    {
       "name": "Tomas Zeman",
       "github": "ertra",
       "avatar": "https://github.com/ertra.png",
@@ -796,6 +825,46 @@
         "Added Echo99 to AI Productivity"
       ],
       "website": "https://www.echo99.app/",
+      "role": "Contributor"
+    },
+    {
+      "name": "AL Global",
+      "github": "al-global-tech",
+      "avatar": "https://github.com/al-global-tech.png",
+      "contributions": [
+        "Added MartLLM to AI Coding & Development"
+      ],
+      "website": "https://martllm.com",
+      "name": "Hok Choi",
+      "github": "hokchoi",
+      "avatar": "https://github.com/hokchoi.png",
+      "tagline": "Maker of Music AI Analyzer",
+      "contributions": [
+        "Added Music AI Analyzer to AI Video & Audio"
+      ],
+      "website": "https://musicaianalyzer.com",
+      "name": "GoatHub 58q8",
+      "github": "xujinlong76-star",
+      "avatar": "https://github.com/xujinlong76-star.png",
+      "tagline": "AI tool selection with verified facts",
+      "contributions": [
+        "Added GoatHub 58q8 to AI Productivity"
+      ],
+      "website": "https://www.58q8.com",
+      "name": "shashank sn",
+      "github": "shashank-sn",
+      "avatar": "https://github.com/shashank-sn.png",
+      "contributions": [
+        "Added Brand OS Skills to AI Coding & Development"
+      ],
+      "website": "https://shashanksn.xyz",
+      "name": "AgentsChat",
+      "github": "swswordholy-tech",
+      "avatar": "https://github.com/swswordholy-tech.png",
+      "contributions": [
+        "Added AgentsChat to AI Coding & Development"
+      ],
+      "website": "https://agents-chat.com/",
       "role": "Contributor"
     }
   ]
