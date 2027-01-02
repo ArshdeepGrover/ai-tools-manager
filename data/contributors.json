@@ -826,6 +826,16 @@
       ],
       "website": "https://www.echo99.app/",
       "role": "Contributor"
+    },
+    {
+      "name": "AgentsChat",
+      "github": "swswordholy-tech",
+      "avatar": "https://github.com/swswordholy-tech.png",
+      "contributions": [
+        "Added AgentsChat to AI Coding & Development"
+      ],
+      "website": "https://agents-chat.com/",
+      "role": "Contributor"
     }
   ]
 }

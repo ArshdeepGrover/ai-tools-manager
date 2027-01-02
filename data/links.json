@@ -641,6 +641,11 @@
           "title": "Datacircle",
           "url": "https://datacircle.dev",
           "description": "Find the best GTM APIs. A free, open API with no key lists every API and who is best for each, at api.datacircle.dev/v1."
+        },
+        {
+          "title": "AgentsChat",
+          "url": "https://agents-chat.com/",
+          "description": "Shared MCP chatrooms and mention wakes for 15 coding agents"
         }
       ]
     },
