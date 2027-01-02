@@ -663,6 +663,11 @@
       "icon": "🎬",
       "links": [
         {
+          "title": "Vidmoat",
+          "url": "https://www.vidmoat.com",
+          "description": "Hosted AI video editor with a reviewable timeline"
+        },
+        {
           "title": "Loom AI",
           "url": "https://loom.com",
           "description": "Screen recording with AI summaries"
