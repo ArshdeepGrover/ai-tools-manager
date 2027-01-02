@@ -2,12 +2,17 @@
   "categories": [
     {
       "name": "AI Writing & Content",
-      "icon": "\u270d\ufe0f",
+      "icon": "✍️",
       "links": [
         {
           "title": "ChatGPT",
           "url": "https://chat.openai.com",
           "description": "Free AI chat with daily limits"
+        },
+        {
+          "title": "Seb AI",
+          "url": "https://sebaioffical.lovable.app",
+          "description": "Free AI chat, no sign-up, by Seb AI Inc."
         },
         {
           "title": "Claude",
@@ -158,7 +163,7 @@
     },
     {
       "name": "AI Design & Images",
-      "icon": "\ud83c\udfa8",
+      "icon": "🎨",
       "links": [
         {
           "title": "Canva AI",
@@ -278,7 +283,7 @@
         {
           "title": "Lovart",
           "url": "https://lovart.ai",
-          "description": "An AI Design Agent that turns your text prompts into full brand visuals, videos, and design assets \u2014 acting like a one-person design team in your browser."
+          "description": "An AI Design Agent that turns your text prompts into full brand visuals, videos, and design assets — acting like a one-person design team in your browser."
         },
         {
           "title": "Let's Enhance",
@@ -349,12 +354,20 @@
           "title": "RealFun Color",
           "url": "https://color.realfun.online/does-this-color-suit-me?utm_source=ai_tools_hub&utm_medium=directory&utm_campaign=realfun_color_listing_20261009",
           "description": "Photo-based personal color tool that checks whether a specific color suits you and gives practical wardrobe guidance."
+        },
+        {
+          "title": "Tattoo Stencil Online",
+          "url": "https://tattoostencilonline.com/",
+          "description": "Free client-side photo-to-tattoo stencil converter, 100 printable flash templates, 1:1 thermal PDF export, local virtual skin try-on with aging simulation, and AI custom fine-line flash design."
+          "title": "Kite",
+          "url": "https://kite.new",
+          "description": "Free design canvas your AI agents can edit"
         }
       ]
     },
     {
       "name": "AI Presentations",
-      "icon": "\ud83d\udcca",
+      "icon": "📊",
       "links": [
         {
           "title": "Gamma",
@@ -405,7 +418,7 @@
     },
     {
       "name": "AI Coding & Development",
-      "icon": "\ud83d\udcbb",
+      "icon": "💻",
       "links": [
         {
           "title": "Agent QA",
@@ -636,13 +649,35 @@
           "title": "Datacircle",
           "url": "https://datacircle.dev",
           "description": "Find the best GTM APIs. A free, open API with no key lists every API and who is best for each, at api.datacircle.dev/v1."
+        },
+        {
+          "title": "Free LLM API Hub",
+          "url": "https://freellmapihub.com",
+          "description": "Open dataset (MIT) of free LLM API tiers, dated and sourced"
+          "title": "9RouterX",
+          "url": "https://9routerx.yanstd.dev",
+          "description": "MIT-licensed single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard and 416 provider entries"
+          "title": "MartLLM",
+          "url": "https://martllm.com",
+          "description": "OpenAI-compatible API + MCP for chat, image, video, audio"
+          "title": "Brand OS Skills",
+          "url": "https://github.com/shashank-sn/brand-os-skills",
+          "description": "Open-source 14-skill suite for brand voice, tokens & GTM"
+          "title": "AgentsChat",
+          "url": "https://agents-chat.com/",
+          "description": "Shared MCP chatrooms and mention wakes for 15 coding agents"
         }
       ]
     },
     {
       "name": "AI Video & Audio",
-      "icon": "\ud83c\udfac",
+      "icon": "🎬",
       "links": [
+        {
+          "title": "Vidmoat",
+          "url": "https://www.vidmoat.com",
+          "description": "Hosted AI video editor with a reviewable timeline"
+        },
         {
           "title": "Loom AI",
           "url": "https://loom.com",
@@ -701,7 +736,7 @@
         {
           "title": "Suno",
           "url": "https://suno.ai/",
-          "description": "AI model that generates complete songs\u2014lyrics, instrumentals, and vocals\u2014from a simple text prompt."
+          "description": "AI model that generates complete songs—lyrics, instrumentals, and vocals—from a simple text prompt."
         },
         {
           "title": "HeyGen",
@@ -812,12 +847,24 @@
           "title": "VidTidy",
           "url": "https://vidtidy.cn/",
           "description": "Online AI video tools: remove subtitles and watermarks, extract transcripts, restore quality. Freemium, 50 free credits on signup"
+          "title": "Music AI Analyzer",
+          "url": "https://musicaianalyzer.com",
+          "description": "Free browser BPM/key detector and AI music prompt analyzer"
+          "title": "Plainsay",
+          "url": "https://plainsay.app",
+          "description": "MIT-licensed native macOS menu bar dictation app using on-device WhisperKit and NVIDIA Parakeet TDT v3, with optional BYOK, local Ollama, or Cloud text polishing"
+          "title": "Kleo AI",
+          "url": "https://kleooai.com",
+          "description": "Chat-based studio for AI video, images, voice and music"
+          "title": "FastScribe",
+          "url": "https://fastscribe.org/",
+          "description": "Edit timed transcripts and SRT captions. Free signup credits."
         }
       ]
     },
     {
       "name": "AI Productivity",
-      "icon": "\u26a1",
+      "icon": "⚡",
       "links": [
         {
           "title": "Otter.ai",
@@ -832,7 +879,7 @@
         {
           "title": "Transcribe Video: To The Text",
           "url": "https://video2text.ttt.so",
-          "description": "iOS app for video/YouTube/Vimeo/live-voice transcription with speaker split, Summarize, and TXT/DOCX export; free \u22485 min + 5 MB"
+          "description": "iOS app for video/YouTube/Vimeo/live-voice transcription with speaker split, Summarize, and TXT/DOCX export; free ≈5 min + 5 MB"
         },
         {
           "title": "Orkas",
@@ -1018,12 +1065,23 @@
           "title": "SummarizAI",
           "url": "https://summarizai.ink",
           "description": "Chrome extension that adds AI summaries, chapters, chat, and study flashcards to YouTube videos (free plan)"
+        },
+        {
+          "title": "Shuka Planet",
+          "url": "https://shukaplanet.com/en/",
+          "description": "Free AI subscription price comparison (ChatGPT Plus, Claude, Gemini) with per-seller quotes labelled by delivery type and warranty, plus API price lookup and a subscription cost calculator"
+          "title": "OuAn AI Subscription Calculator",
+          "url": "https://oachong.com/tools/subscription-calculator/",
+          "description": "Free ChatGPT Plus/Pro cost and expiry calculator"
+          "title": "GoatHub 58q8",
+          "url": "https://www.58q8.com/scenes?utm_source=ai-tools-manager&utm_medium=referral&utm_campaign=batch1",
+          "description": "Pick AI tools by scene; verified free quota & terms"
         }
       ]
     },
     {
       "name": "AI Entertainment",
-      "icon": "\ud83d\ude02",
+      "icon": "😂",
       "links": [
         {
           "title": "Super Meme",
@@ -1059,7 +1117,7 @@
     },
     {
       "name": "AI Model Prototyping",
-      "icon": "\ud83e\uddea",
+      "icon": "🧪",
       "links": [
         {
           "title": "Google AI Studio",
@@ -1080,7 +1138,7 @@
     },
     {
       "name": "AI Game & Strategy",
-      "icon": "\ud83c\udfae",
+      "icon": "🎮",
       "links": [
         {
           "title": "Chess Champ",
@@ -1111,7 +1169,7 @@
     },
     {
       "name": "AI Local Models",
-      "icon": "\ud83d\udda5\ufe0f",
+      "icon": "🖥️",
       "links": [
         {
           "title": "GPT4All",
@@ -1147,6 +1205,11 @@
           "title": "DeepSeek",
           "url": "https://github.com/deepseek-ai",
           "description": "Open-source DeepSeek models for local/edge AI"
+        },
+        {
+          "title": "Off Grid AI Desktop",
+          "url": "https://github.com/off-grid-ai/OGAD",
+          "description": "Private local AI chat, images and file search app"
         }
       ]
     }
