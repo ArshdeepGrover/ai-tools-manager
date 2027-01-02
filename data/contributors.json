@@ -883,6 +883,9 @@
         "Added Tattoo Stencil Online to AI Design & Images"
       ],
       "website": "https://tattoostencilonline.com/",
+      "role": "Contributor"
+    },
+    {
       "name": "Konrad Sierzputowski",
       "github": "conrader",
       "avatar": "https://github.com/conrader.png",
@@ -890,6 +893,9 @@
         "Added Plainsay to AI Video & Audio category"
       ],
       "website": "https://plainsay.app",
+      "role": "Contributor"
+    },
+    {
       "name": "Kleo AI",
       "github": "tonnooooo",
       "avatar": "https://github.com/tonnooooo.png",
@@ -898,18 +904,24 @@
       ],
       "role": "Contributor",
       "website": "https://kleooai.com"
+    },
+    {
       "name": "alichherawalla",
       "github": "alichherawalla",
       "avatar": "https://github.com/alichherawalla.png",
       "tagline": "Off Grid AI",
       "contributions": ["Added Off Grid AI Desktop to AI Local Models"],
       "website": "https://getoffgridai.co",
+      "role": "Contributor"
+    },
+    {
       "name": "KevinKaul",
       "github": "KevinKaul",
       "avatar": "https://github.com/KevinKaul.png",
       "contributions": [
         "Proposed FastScribe for the AI Video & Audio category"
       ],
+      "role": "Contributor"
     },
     {
       "name": "Tomas Zeman",
@@ -929,6 +941,9 @@
       "contributions": [
         "Added SealedIn MCP public model discovery"
       ],
+      "role": "Contributor"
+    },
+    {
       "name": "liuxiaopai-ai",
       "github": "liuxiaopai-ai",
       "avatar": "https://github.com/liuxiaopai-ai.png",
@@ -937,10 +952,16 @@
         "Added A7s Builder to AI Coding & Development"
       ],
       "website": "https://builder.a7s.ai",
+      "role": "Contributor"
+    },
+    {
       "name": "pahaa97",
       "github": "pahaa97",
       "avatar": "https://github.com/pahaa97.png",
       "contributions": ["Added Seonix to AI Writing & Content"],
+      "role": "Contributor"
+    },
+    {
       "name": "60db Team",
       "github": "uditgoenka",
       "avatar": "https://github.com/uditgoenka.png",
@@ -949,12 +970,18 @@
         "Added 60db to AI Video & Audio"
       ],
       "website": "https://60db.ai",
+      "role": "Contributor"
+    },
+    {
       "name": "Jason Yu",
       "github": "xxrenzhe",
       "avatar": "https://github.com/xxrenzhe.png",
       "tagline": "Maker of ClipReap",
       "contributions": ["Added ClipReap to AI Video & Audio"],
       "website": "https://freeaiclipper.com/",
+      "role": "Contributor"
+    },
+    {
       "name": "John Xie",
       "github": "johnxie",
       "avatar": "https://github.com/johnxie.png",
@@ -963,6 +990,8 @@
       ],
       "role": "Contributor",
       "website": "https://www.taskade.com"
+    },
+    {
       "name": "AutoCat",
       "github": "ij8055563-wq",
       "avatar": "https://github.com/ij8055563-wq.png",
@@ -971,18 +1000,27 @@
         "Added AutoCat to AI Productivity"
       ],
       "website": "https://autocatsol.com",
+      "role": "Contributor"
+    },
+    {
       "name": "Ankur Shrestha",
       "github": "ankurmans",
       "avatar": "https://github.com/ankurmans.png",
       "contributions": [
         "Added Pepys Transcribe to AI Video & Audio"
       ],
+      "role": "Contributor"
+    },
+    {
       "name": "Paco Cartones",
       "github": "pacocartones",
       "avatar": "https://github.com/pacocartones.png",
       "contributions": [
         "Added Free LLM API Hub to AI Coding & Development category"
       ],
+      "role": "Contributor"
+    },
+    {
       "name": "Muhammad Dian",
       "github": "yanstd888",
       "avatar": "https://github.com/yanstd888.png",
@@ -991,12 +1029,18 @@
         "Added 9RouterX to AI Coding & Development"
       ],
       "website": "https://yanstd.dev",
+      "role": "Contributor"
+    },
+    {
       "name": "Seb AI",
       "github": "UnknownXExploits",
       "avatar": "https://github.com/UnknownXExploits.png",
       "tagline": "Seb AI Inc",
       "contributions": ["Added Seb AI to AI Writing & Content"],
       "website": "https://sebaioffical.lovable.app",
+      "role": "Contributor"
+    },
+    {
       "name": "Frederick Abila",
       "github": "fredabila",
       "avatar": "https://github.com/fredabila.png",
@@ -1005,6 +1049,9 @@
         "Added Vidmoat to AI Video & Audio"
       ],
       "website": "https://www.vidmoat.com",
+      "role": "Contributor"
+    },
+    {
       "name": "AL Global",
       "github": "al-global-tech",
       "avatar": "https://github.com/al-global-tech.png",
@@ -1012,6 +1059,9 @@
         "Added MartLLM to AI Coding & Development"
       ],
       "website": "https://martllm.com",
+      "role": "Contributor"
+    },
+    {
       "name": "Hok Choi",
       "github": "hokchoi",
       "avatar": "https://github.com/hokchoi.png",
@@ -1020,6 +1070,9 @@
         "Added Music AI Analyzer to AI Video & Audio"
       ],
       "website": "https://musicaianalyzer.com",
+      "role": "Contributor"
+    },
+    {
       "name": "GoatHub 58q8",
       "github": "xujinlong76-star",
       "avatar": "https://github.com/xujinlong76-star.png",
@@ -1028,6 +1081,9 @@
         "Added GoatHub 58q8 to AI Productivity"
       ],
       "website": "https://www.58q8.com",
+      "role": "Contributor"
+    },
+    {
       "name": "shashank sn",
       "github": "shashank-sn",
       "avatar": "https://github.com/shashank-sn.png",
@@ -1035,6 +1091,9 @@
         "Added Brand OS Skills to AI Coding & Development"
       ],
       "website": "https://shashanksn.xyz",
+      "role": "Contributor"
+    },
+    {
       "name": "AgentsChat",
       "github": "swswordholy-tech",
       "avatar": "https://github.com/swswordholy-tech.png",

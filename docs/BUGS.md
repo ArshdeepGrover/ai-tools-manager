@@ -2,7 +2,7 @@
 
 Single source of truth for known defects in this repo. Kiro maintains this file: it re-analyses the codebase and updates this register **before** fixing anything, so the list reflects reality rather than history.
 
-- **Audited:** 2026-11-22 against `master` @ `3fd6b38` (previous audit: 2026-11-13 @ `67d7d45`)
+- **Audited:** 2027-01-02 against `master` @ `e563873` (previous audit: 2026-11-22 @ `3fd6b38`)
 - **Protocol:** `.kiro/steering/bug-workflow.md`
 
 ## Legend
@@ -31,6 +31,8 @@ Status: `open` · `in-progress` · `fixed` · `wontfix`
 - `validate-links.js --duplicates-only` and `validate-contributors.js --quick` now fail when a raw `"title"`/`"github"` key has no parsed object of its own (fused entries), so CI fails on exactly this damage.
 - The pre-commit hook now runs both structural checks on every branch, not only `production`, so the contributor's own commit is blocked. Contributors must re-run `./setup-hooks.sh`; the hook in this clone's `.git/hooks` is still the September 2025 copy.
 
+**Recurred 2027-01-02.** Merging `master` into PR branches through GitHub broke `contributors.json` from `8554f21` (#278) and `links.json` from `5b136a9` (#287); every later merge that day carried the damage (BUG-026, BUG-027). These merge commits were created on GitHub, so no local hook could have run.
+
 **Why it is still open.** The root cause is a repository setting, which cannot be changed from the code. Whether `Validate Data` reported failure on these PRs also could not be checked from the audit session (no GitHub API access).
 
 **Fix direction.** Settings → Branches → add a rule for `master` (and `production`): require status check `validate-data`, and require branches to be up to date before merging. Longer term, remove the shared-array conflict surface: one file per tool / contributor (`data/tools/<slug>.json`) assembled into `links.json` at build time.
@@ -40,6 +42,40 @@ Status: `open` · `in-progress` · `fixed` · `wontfix`
 ---
 
 ## Fixed
+
+### Fixed 2027-01-02
+
+All entries in this group are in the working tree on top of `e563873`, **commit pending**. The `script.js` and `sw.js` fixes were verified in headless Chrome before and after, with the GitHub API and CDN mocked.
+
+### BUG-026 · `data/links.json` was not valid JSON (third recurrence of BUG-001) · P0 · fixed
+
+Parse error at line 367. Lost `},`/`{` separators fused tools across several categories. Separators restored, and every entry compared with the commit its PR submitted. The live site was not affected, because it was still serving the older data.
+
+**Verified.** 245 parsed tools match 245 raw `"title":` keys; `validate-json` and `check-duplicates` pass; the page reports 245 tools across 10 categories.
+
+### BUG-027 · `data/contributors.json` was not valid JSON (third recurrence of BUG-002) · P2 · fixed
+
+Parse error at line 901. Same cause; 19 contributors had also lost the required `role`, restored from their PR commits.
+
+**Verified.** 98 parsed contributors match 98 raw `"github":` keys; `validate-contributors.js --quick` passes; the page reports 98 contributors.
+
+### BUG-028 · A quote in a tool title or contributor name could inject code · P1 · fixed
+
+`escapeJsString()` (`script.js`) escaped for JavaScript but not for the HTML attribute around it, so a `"` closed the `onclick` attribute and an entity such as `&#39;` decoded back into a quote. It now escapes for JS first, then for HTML.
+
+**Verified.** With hostile titles and names in the data, injected attributes went from 2 to 0 and the payload no longer runs. Titles with quotes, apostrophes and backslashes reach analytics unchanged.
+
+### BUG-029 · GitHub stats froze for returning visitors · P2 · fixed
+
+`sw.js` served every cross-origin request cache-first, including `api.github.com`, which defeated the one-hour limit from BUG-022. Only the hosts in `STATIC_CDN_HOSTS` are now cached. `CACHE_NAME` is bumped to `ai-tools-hub-v1.0.4`, which also clears the frozen responses.
+
+**Verified.** With an API that returns a higher count on each call and `localStorage` cleared, three reloads showed 102, 102, 102 before and 102, 103, 104 after.
+
+### BUG-030 · Buttons on the update popup did nothing · P2 · fixed
+
+"Later" called `dismissNotification()` without the notification. "Update Now" reloaded only if a service worker was waiting, but `sw.js` activates itself on install. "Later" now passes the notification and "Update Now" always reloads.
+
+**Verified.** "Later" removes the popup; "Update Now" reloads the page and only the new cache remains.
 
 ### Fixed 2026-11-22
 

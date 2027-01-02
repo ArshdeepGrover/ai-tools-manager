@@ -1,7 +1,7 @@
 // Service Worker for AI Tools Hub PWA
 // Implements offline functionality with strategic caching
 
-const CACHE_NAME = "ai-tools-hub-v1.0.3";
+const CACHE_NAME = "ai-tools-hub-v1.0.4";
 const DATA_CACHE_NAME = "ai-tools-data-v1.0.0";
 
 // Files to cache for offline functionality.
@@ -20,6 +20,14 @@ const FILES_TO_CACHE = [
   "/assets/favicon.svg",
   // External CDN resources - versions must match index.html
   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+];
+
+// External hosts serving static, versioned files that are safe to cache forever.
+// Everything else cross-origin (e.g. the GitHub API) goes straight to the network.
+const STATIC_CDN_HOSTS = [
+  "cdnjs.cloudflare.com",
+  "fonts.googleapis.com",
+  "fonts.gstatic.com",
 ];
 
 // Data files that need network-first strategy
@@ -99,6 +107,7 @@ self.addEventListener("fetch", (event) => {
 
   // Handle external CDN resources with Cache First strategy
   if (url.origin !== location.origin) {
+    if (!STATIC_CDN_HOSTS.includes(url.hostname)) return;
     event.respondWith(cacheFirstStrategy(request));
     return;
   }

@@ -17,15 +17,19 @@ function escapeHtml(value) {
     .replace(/'/g, "&#39;");
 }
 
-// Escape a value for use inside a single-quoted JS string (inline handlers).
+// Escape a value for use inside a single-quoted JS string in an inline handler
+// attribute, e.g. onclick="fn('${escapeJsString(x)}')". The browser decodes HTML
+// entities before running the handler, so escape for JS first, then for HTML.
 function escapeJsString(value) {
   if (value == null) return "";
-  return String(value)
-    .replace(/\\/g, "\\\\")
-    .replace(/'/g, "\\'")
-    .replace(/"/g, '\\"')
-    .replace(/\n/g, "\\n")
-    .replace(/\r/g, "\\r");
+  return escapeHtml(
+    String(value)
+      .replace(/\\/g, "\\\\")
+      .replace(/'/g, "\\'")
+      .replace(/"/g, '\\"')
+      .replace(/\n/g, "\\n")
+      .replace(/\r/g, "\\r"),
+  );
 }
 
 // Safely derive the hostname from a URL; returns "" if it can't be parsed.
@@ -1431,13 +1435,15 @@ class PWAManager {
           action: () => {
             if (this.swRegistration.waiting) {
               this.swRegistration.waiting.postMessage({ type: "SKIP_WAITING" });
-              window.location.reload();
             }
+            // sw.js activates itself on install, so usually nothing is
+            // waiting by now and a reload alone picks up the new version.
+            window.location.reload();
           },
         },
         {
           text: "Later",
-          action: () => this.dismissNotification(),
+          action: () => this.dismissNotification(updateNotification),
         },
       ],
     );
