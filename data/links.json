@@ -356,6 +356,9 @@
           "description": "Photo-based personal color tool that checks whether a specific color suits you and gives practical wardrobe guidance."
         },
         {
+          "title": "Hang a Masterpiece",
+          "url": "https://hangamasterpiece.com/your-room",
+          "description": "AI that picks the right masterpiece for your wall"
           "title": "Tattoo Stencil Online",
           "url": "https://tattoostencilonline.com/",
           "description": "Free client-side photo-to-tattoo stencil converter, 100 printable flash templates, 1:1 thermal PDF export, local virtual skin try-on with aging simulation, and AI custom fine-line flash design."
