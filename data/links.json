@@ -349,6 +349,11 @@
           "title": "RealFun Color",
           "url": "https://color.realfun.online/does-this-color-suit-me?utm_source=ai_tools_hub&utm_medium=directory&utm_campaign=realfun_color_listing_20261009",
           "description": "Photo-based personal color tool that checks whether a specific color suits you and gives practical wardrobe guidance."
+        },
+        {
+          "title": "Kite",
+          "url": "https://kite.new",
+          "description": "Free design canvas your AI agents can edit"
         }
       ]
     },
@@ -812,6 +817,12 @@
           "title": "Plainsay",
           "url": "https://plainsay.app",
           "description": "MIT-licensed native macOS menu bar dictation app using on-device WhisperKit and NVIDIA Parakeet TDT v3, with optional BYOK, local Ollama, or Cloud text polishing"
+          "title": "Kleo AI",
+          "url": "https://kleooai.com",
+          "description": "Chat-based studio for AI video, images, voice and music"
+          "title": "FastScribe",
+          "url": "https://fastscribe.org/",
+          "description": "Edit timed transcripts and SRT captions. Free signup credits."
         }
       ]
     },
@@ -823,6 +834,11 @@
           "title": "Otter.ai",
           "url": "https://otter.ai",
           "description": "Free AI meeting transcription"
+        },
+        {
+          "title": "Echo99",
+          "url": "https://www.echo99.app/",
+          "description": "Local Mac call recording and speaker-labeled transcripts"
         },
         {
           "title": "Transcribe Video: To The Text",
@@ -1142,6 +1158,11 @@
           "title": "DeepSeek",
           "url": "https://github.com/deepseek-ai",
           "description": "Open-source DeepSeek models for local/edge AI"
+        },
+        {
+          "title": "Off Grid AI Desktop",
+          "url": "https://github.com/off-grid-ai/OGAD",
+          "description": "Private local AI chat, images and file search app"
         }
       ]
     }
