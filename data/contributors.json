@@ -828,6 +828,14 @@
       "role": "Contributor"
     },
     {
+      "name": "Hok Choi",
+      "github": "hokchoi",
+      "avatar": "https://github.com/hokchoi.png",
+      "tagline": "Maker of Music AI Analyzer",
+      "contributions": [
+        "Added Music AI Analyzer to AI Video & Audio"
+      ],
+      "website": "https://musicaianalyzer.com",
       "name": "GoatHub 58q8",
       "github": "xujinlong76-star",
       "avatar": "https://github.com/xujinlong76-star.png",
