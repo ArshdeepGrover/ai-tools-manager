@@ -664,6 +664,9 @@
           "description": "Find the best GTM APIs. A free, open API with no key lists every API and who is best for each, at api.datacircle.dev/v1."
         },
         {
+          "title": "SealedIn MCP",
+          "url": "https://sealedin.ai/mcp",
+          "description": "Private AI router; no signup; uncensored/abliterated models"
           "title": "A7s Builder",
           "url": "https://github.com/A7s-AI/a7s-builder",
           "description": "MIT open-source AI builder for Cloudflare full-stack SaaS"
