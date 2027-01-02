@@ -651,6 +651,9 @@
           "description": "Find the best GTM APIs. A free, open API with no key lists every API and who is best for each, at api.datacircle.dev/v1."
         },
         {
+          "title": "Free LLM API Hub",
+          "url": "https://freellmapihub.com",
+          "description": "Open dataset (MIT) of free LLM API tiers, dated and sourced"
           "title": "9RouterX",
           "url": "https://9routerx.yanstd.dev",
           "description": "MIT-licensed single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard and 416 provider entries"
