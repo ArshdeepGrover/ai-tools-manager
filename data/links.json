@@ -1093,6 +1093,9 @@
           "description": "Chrome extension that adds AI summaries, chapters, chat, and study flashcards to YouTube videos (free plan)"
         },
         {
+          "title": "ChatTable",
+          "url": "https://github.com/Garyxie-ing/chattable",
+          "description": "Open-source multi-AI group chat roundtable"
           "title": "AutoCat",
           "url": "https://autocatsol.com",
           "description": "176 free tools + Solana token scanner + MCP for agents"
