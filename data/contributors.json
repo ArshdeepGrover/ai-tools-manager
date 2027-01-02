@@ -1102,6 +1102,16 @@
       ],
       "website": "https://agents-chat.com/",
       "role": "Contributor"
+    },
+    {
+      "name": "OpeningsFirst",
+      "github": "arpitpatel25",
+      "avatar": "https://github.com/arpitpatel25.png",
+      "contributions": [
+        "Added OpeningsFirst to AI Productivity"
+      ],
+      "website": "https://openingsfirst.com/",
+      "role": "Contributor"
     }
   ]
 }
