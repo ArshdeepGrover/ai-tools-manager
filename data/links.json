@@ -10,6 +10,11 @@
           "description": "Free AI chat with daily limits"
         },
         {
+          "title": "Seb AI",
+          "url": "https://sebaioffical.lovable.app",
+          "description": "Free AI chat, no sign-up, by Seb AI Inc."
+        },
+        {
           "title": "Claude",
           "url": "https://claude.ai",
           "description": "Free AI assistant with generous limits"
@@ -349,6 +354,14 @@
           "title": "RealFun Color",
           "url": "https://color.realfun.online/does-this-color-suit-me?utm_source=ai_tools_hub&utm_medium=directory&utm_campaign=realfun_color_listing_20261009",
           "description": "Photo-based personal color tool that checks whether a specific color suits you and gives practical wardrobe guidance."
+        },
+        {
+          "title": "Tattoo Stencil Online",
+          "url": "https://tattoostencilonline.com/",
+          "description": "Free client-side photo-to-tattoo stencil converter, 100 printable flash templates, 1:1 thermal PDF export, local virtual skin try-on with aging simulation, and AI custom fine-line flash design."
+          "title": "Kite",
+          "url": "https://kite.new",
+          "description": "Free design canvas your AI agents can edit"
         }
       ]
     },
@@ -641,6 +654,15 @@
           "title": "9RouterX",
           "url": "https://9routerx.yanstd.dev",
           "description": "MIT-licensed single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard and 416 provider entries"
+          "title": "MartLLM",
+          "url": "https://martllm.com",
+          "description": "OpenAI-compatible API + MCP for chat, image, video, audio"
+          "title": "Brand OS Skills",
+          "url": "https://github.com/shashank-sn/brand-os-skills",
+          "description": "Open-source 14-skill suite for brand voice, tokens & GTM"
+          "title": "AgentsChat",
+          "url": "https://agents-chat.com/",
+          "description": "Shared MCP chatrooms and mention wakes for 15 coding agents"
         }
       ]
     },
@@ -648,6 +670,11 @@
       "name": "AI Video & Audio",
       "icon": "🎬",
       "links": [
+        {
+          "title": "Vidmoat",
+          "url": "https://www.vidmoat.com",
+          "description": "Hosted AI video editor with a reviewable timeline"
+        },
         {
           "title": "Loom AI",
           "url": "https://loom.com",
@@ -812,6 +839,20 @@
           "title": "GetYouTubeTranscript",
           "url": "https://getyoutubetranscript.com",
           "description": "YouTube transcripts, subtitles and AI video summaries"
+        },
+        {
+          "title": "Music AI Analyzer",
+          "url": "https://musicaianalyzer.com",
+          "description": "Free browser BPM/key detector and AI music prompt analyzer"
+          "title": "Plainsay",
+          "url": "https://plainsay.app",
+          "description": "MIT-licensed native macOS menu bar dictation app using on-device WhisperKit and NVIDIA Parakeet TDT v3, with optional BYOK, local Ollama, or Cloud text polishing"
+          "title": "Kleo AI",
+          "url": "https://kleooai.com",
+          "description": "Chat-based studio for AI video, images, voice and music"
+          "title": "FastScribe",
+          "url": "https://fastscribe.org/",
+          "description": "Edit timed transcripts and SRT captions. Free signup credits."
         }
       ]
     },
@@ -1018,6 +1059,17 @@
           "title": "SummarizAI",
           "url": "https://summarizai.ink",
           "description": "Chrome extension that adds AI summaries, chapters, chat, and study flashcards to YouTube videos (free plan)"
+        },
+        {
+          "title": "Shuka Planet",
+          "url": "https://shukaplanet.com/en/",
+          "description": "Free AI subscription price comparison (ChatGPT Plus, Claude, Gemini) with per-seller quotes labelled by delivery type and warranty, plus API price lookup and a subscription cost calculator"
+          "title": "OuAn AI Subscription Calculator",
+          "url": "https://oachong.com/tools/subscription-calculator/",
+          "description": "Free ChatGPT Plus/Pro cost and expiry calculator"
+          "title": "GoatHub 58q8",
+          "url": "https://www.58q8.com/scenes?utm_source=ai-tools-manager&utm_medium=referral&utm_campaign=batch1",
+          "description": "Pick AI tools by scene; verified free quota & terms"
         }
       ]
     },
@@ -1147,6 +1199,11 @@
           "title": "DeepSeek",
           "url": "https://github.com/deepseek-ai",
           "description": "Open-source DeepSeek models for local/edge AI"
+        },
+        {
+          "title": "Off Grid AI Desktop",
+          "url": "https://github.com/off-grid-ai/OGAD",
+          "description": "Private local AI chat, images and file search app"
         }
       ]
     }
