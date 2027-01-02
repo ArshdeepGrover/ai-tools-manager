@@ -643,6 +643,9 @@
           "description": "Find the best GTM APIs. A free, open API with no key lists every API and who is best for each, at api.datacircle.dev/v1."
         },
         {
+          "title": "MartLLM",
+          "url": "https://martllm.com",
+          "description": "OpenAI-compatible API + MCP for chat, image, video, audio"
           "title": "Brand OS Skills",
           "url": "https://github.com/shashank-sn/brand-os-skills",
           "description": "Open-source 14-skill suite for brand voice, tokens & GTM"

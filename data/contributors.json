@@ -828,6 +828,13 @@
       "role": "Contributor"
     },
     {
+      "name": "AL Global",
+      "github": "al-global-tech",
+      "avatar": "https://github.com/al-global-tech.png",
+      "contributions": [
+        "Added MartLLM to AI Coding & Development"
+      ],
+      "website": "https://martllm.com",
       "name": "Hok Choi",
       "github": "hokchoi",
       "avatar": "https://github.com/hokchoi.png",
