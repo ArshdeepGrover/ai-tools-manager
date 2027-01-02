@@ -923,6 +923,12 @@
       "role": "Contributor"
     },
     {
+      "name": "Jason Yu",
+      "github": "xxrenzhe",
+      "avatar": "https://github.com/xxrenzhe.png",
+      "tagline": "Maker of ClipReap",
+      "contributions": ["Added ClipReap to AI Video & Audio"],
+      "website": "https://freeaiclipper.com/",
       "name": "John Xie",
       "github": "johnxie",
       "avatar": "https://github.com/johnxie.png",
